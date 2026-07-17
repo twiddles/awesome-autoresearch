@@ -191,7 +191,7 @@ Systems where agents improve their own architectures, prompts, or scaffolding.
 | **ai-boost/awesome-ai-for-science** | Curated list of AI tools for scientific discovery across physics, chemistry, biology, materials, and more | [GitHub](https://github.com/ai-boost/awesome-ai-for-science) |
 | **caramaschiHG/awesome-ai-agents-2026** | Comprehensive list of 300+ AI agents, frameworks & tools in 2026 | [GitHub](https://github.com/caramaschiHG/awesome-ai-agents-2026) |
 | **AutRes** | Organization supporting automated research tooling and community | [Website](https://www.autores.one/english) |
-| **"What's Missing in Autonomous Research?"** | Survey covering 56 autonomous-research systems across 7 design axes, with an Evidence Reliability Grade for each; also maps how each system's outputs get benchmarked and verified | [Project Page](https://haizhaoyang.github.io/research/autoresearch-survey.html) |
+| **What's Missing in Autonomous Research?** | Survey covering 56 autonomous-research systems across 7 design axes, with an Evidence Reliability Grade for each; also maps how each system's outputs get benchmarked and verified | [Project Page](https://haizhaoyang.github.io/research/autoresearch-survey.html) |
 
 ---
 
