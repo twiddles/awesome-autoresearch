@@ -89,6 +89,8 @@ Full-pipeline systems that go beyond metric optimization to conduct end-to-end r
 | **facebookresearch/aira-dojo** | AI Research Agent DOJO by Meta — training environment for research agents | [GitHub](https://github.com/facebookresearch/aira-dojo) · [Paper](https://arxiv.org/abs/2507.02554) |
 | **Alpha-Innovator/Dolphin** | Automated scientific research framework | [GitHub](https://github.com/Alpha-Innovator/Dolphin) · [Paper](https://arxiv.org/abs/2501.03916) |
 | **MLR-Copilot** | Autonomous ML research based on LLM agents: idea generation → experiment implementation → execution. Three-phase pipeline | [Paper](https://arxiv.org/abs/2408.14033) |
+| **AutoResearch-Factory/Agon** | Autonomous research orchestrator built on the "Prompt Economy" principle; runs scientist/coder/auditor/reviewer roles through a topic → idea → proposal → experiment loop, with a 30-day unattended run across 10+ disciplines | [GitHub](https://github.com/AutoResearch-Factory/Agon) · [Paper](https://arxiv.org/abs/2606.24177) |
+| **Daviddjddu/Autonumerics** | PDE-agnostic multi-agent pipeline that autonomously designs, implements, debugs, and verifies classical (non-neural) numerical solvers from natural-language descriptions; matches or beats neural/LLM baselines on 24 canonical and real-world PDE problems | [GitHub](https://github.com/Daviddjddu/Autonumerics) · [Paper](https://arxiv.org/abs/2602.17607) |
 
 ---
 
@@ -163,6 +165,7 @@ Systems where agents improve their own architectures, prompts, or scaffolding.
 | **SWE-bench** | Benchmark for automated software engineering — used to evaluate self-improving coding agents | [GitHub](https://github.com/princeton-nlp/SWE-bench) |
 | **RE-Bench** | Frontier AI R&D benchmark — evaluates AI agents on challenging ML research tasks | [Paper](https://arxiv.org/abs/2411.15114) |
 | **MLE-bench** | Kaggle-style ML engineering benchmark by OpenAI | [GitHub](https://github.com/openai/mle-bench) |
+| **PerspectiveGap** | Benchmark for LLMs composing multi-agent orchestration prompts (110 scenarios, 10 topologies); best of 33 models tested clears only 62% combined pass rate | [GitHub](https://github.com/WhymustIhaveaname/PerspectiveGap) · [Paper](https://arxiv.org/abs/2606.08878) |
 
 ---
 
@@ -188,6 +191,7 @@ Systems where agents improve their own architectures, prompts, or scaffolding.
 | **ai-boost/awesome-ai-for-science** | Curated list of AI tools for scientific discovery across physics, chemistry, biology, materials, and more | [GitHub](https://github.com/ai-boost/awesome-ai-for-science) |
 | **caramaschiHG/awesome-ai-agents-2026** | Comprehensive list of 300+ AI agents, frameworks & tools in 2026 | [GitHub](https://github.com/caramaschiHG/awesome-ai-agents-2026) |
 | **AutRes** | Organization supporting automated research tooling and community | [Website](https://www.autores.one/english) |
+| **What's Missing in Autonomous Research?** | Survey covering 56 autonomous-research systems across 7 design axes, with an Evidence Reliability Grade for each; also maps how each system's outputs get benchmarked and verified | [Project Page](https://haizhaoyang.github.io/research/autoresearch-survey.html) |
 
 ---
 
